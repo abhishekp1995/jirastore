@@ -7,7 +7,6 @@ import sql_queries as sq
 DB_DIR = Path(__file__).resolve().parent
 DB_PATH = DB_DIR / "database.db"
 
-
 @contextmanager
 def get_connection():
     conn = sqlite3.connect(DB_PATH, timeout=10)
@@ -21,7 +20,6 @@ def get_connection():
         raise
     finally:
         conn.close()
-
 
 def create_jira(jira_id, problem_statement, system, status, dev_assigned, jira_url):
     with get_connection() as conn:
