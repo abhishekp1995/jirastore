@@ -2,7 +2,7 @@ import sqlite3
 from contextlib import contextmanager
 from pathlib import Path
 
-import sql_queries as sq
+from db import sql_queries as sq
 
 DB_DIR = Path(__file__).resolve().parent
 DB_PATH = DB_DIR / "database.db"
